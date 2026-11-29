@@ -189,13 +189,13 @@ footer{text-align:center;font-size:11px;color:var(--muted-2);margin:22px 0 8px;l
   </header>
 
   <nav class="tabs" id="tabs">
-    <button class="tab active" data-panel="overview" type="button">Prehľad</button>
-    <button class="tab" data-panel="meals" type="button">Jedálniček</button>
+    <button class="tab active" data-panel="meals" type="button">Jedálniček</button>
+    <button class="tab" data-panel="overview" type="button">Prehľad</button>
     <button class="tab" data-panel="shop" type="button">Nákup</button>
     <button class="tab" data-panel="train" type="button">Tréning</button>
   </nav>
 
-  <div id="panel-overview">
+  <div id="panel-overview" class="hidden">
   <section class="card">
     <h2>Denný cieľ</h2>
     <div class="targets" id="targets"></div>
@@ -226,7 +226,7 @@ footer{text-align:center;font-size:11px;color:var(--muted-2);margin:22px 0 8px;l
 
   </div><!-- /panel-overview -->
 
-  <div id="panel-meals" class="hidden"></div>
+  <div id="panel-meals"></div>
   <div id="panel-shop" class="hidden"></div>
   <div id="panel-train" class="hidden"></div>
 
